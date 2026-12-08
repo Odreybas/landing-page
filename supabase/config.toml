@@ -1,0 +1,2 @@
+[functions.intake-review]
+verify_jwt = false
